@@ -3,14 +3,14 @@
  "usuario": "riokuroxi-svg",
  "repos": [
   "Shin-MD",
-  "Shin-MD-Go",
+  "riokuroxi-svg.github.io",
   "riokuroxi-svg",
+  "Shin-MD-Go",
   "kuroxi-platform",
   "Lab2experimental",
   "Ginko-Covers"
  ],
  "semanas": [
-  0,
   0,
   1,
   53,
@@ -21,12 +21,13 @@
   70,
   129,
   30,
+  39,
   0
  ],
  "semana_parcial": true,
- "ultimas_4": 229,
- "cuatro_anteriores": 60,
- "delta": "+282 %",
- "delta_num": 282,
- "actualizado": "2026-11-23"
+ "ultimas_4": 268,
+ "cuatro_anteriores": 7,
+ "delta": "+3729 %",
+ "delta_num": 3729,
+ "actualizado": "2026-11-30"
 }
