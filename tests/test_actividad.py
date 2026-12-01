@@ -4,7 +4,7 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
-from PIL import Image
+from PIL import Image, ImageChops
 
 spec = importlib.util.spec_from_file_location('actividad', Path(__file__).resolve().parents[1] / 'tools/actividad.py')
 actividad = importlib.util.module_from_spec(spec)
@@ -34,6 +34,18 @@ class ActividadTest(unittest.TestCase):
         with patch.object(actividad, 'pedir', side_effect=RuntimeError('fallo')):
             with self.assertRaises(RuntimeError):
                 list(actividad.paginar('https://example.test'))
+
+    def test_ilustraciones_se_mueven(self):
+        root = Path(__file__).resolve().parents[1]
+        for ruta in ('assets/portada-animada.gif', 'assets/anime/noche-animada.gif'):
+            with self.subTest(ruta=ruta), Image.open(root / ruta) as gif:
+                self.assertGreater(gif.n_frames, 15)
+                gif.seek(0)
+                primero = gif.convert('RGB')
+                gif.seek(15)
+                siguiente = gif.convert('RGB')
+                diferencia = ImageChops.difference(primero, siguiente).convert('L')
+                self.assertGreater(sum(n for valor, n in enumerate(diferencia.histogram()) if valor > 16), 500)
 
     def test_gif_se_anima(self):
         with tempfile.TemporaryDirectory() as tmp:

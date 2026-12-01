@@ -96,13 +96,17 @@ def dibujar(datos, destino=None):
             base = 214
             altura = max(5, int(115 * valor / maximo))
             d.rounded_rectangle((x, base-altura, x+28, base), radius=8, fill='#efdce9')
-            d.rounded_rectangle((x, base-altura, x+28, base), radius=8, fill=('#df6d99' if n == 11 else '#bd97d7'))
+            # La luz recorre las barras; su altura siempre representa el dato real.
+            distancia = min((n - frame / 2) % 12, (frame / 2 - n) % 12)
+            color = '#ef94b6' if distancia < 1.2 else ('#df6d99' if n == 11 else '#bd97d7')
+            d.rounded_rectangle((x, base-altura, x+28, base), radius=8, fill=color)
         d.text((460, 31), f"{datos['repositorios']} repos públicos · ramas principales", font=regular, fill='#5f5478')
         d.text((460, 225), 'más antiguo', font=regular, fill='#81738f')
         d.text((953, 225), 'actual', font=regular, fill='#81738f')
         x = 460 + ((frame * 20) % 570)
         y = 68 + 3 * math.sin(frame * math.pi / 12)
-        d.ellipse((x-3, y-3, x+3, y+3), fill='#ec94b8')
+        d.ellipse((x-5, y-5, x+5, y+5), fill='#e36d9b')
+        d.ellipse((x-2, y-2, x+2, y+2), fill='#fff8fb')
         frames.append(im.quantize(colors=128, method=Image.Quantize.FASTOCTREE))
     frames[0].save(destino, save_all=True, append_images=frames[1:], duration=120, loop=0, optimize=True, disposal=2)
 

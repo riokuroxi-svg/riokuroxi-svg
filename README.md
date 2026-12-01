@@ -4,9 +4,7 @@
 
 [Sobre mí](#-sobre-mí) · [Actividad](#-actividad) · [Proyectos](#-proyectos) · [Instalación](#-prueba-shin-md) · [Herramientas](#-herramientas) · [Contacto](#-contacto)
 
-<a href="https://github.com/riokuroxi-svg/Shin-MD"><img src="assets/insignias/shin-md.svg" height="34" alt="Shin-MD"/></a>
-<a href="https://github.com/riokuroxi-svg/Shin-MD/blob/main/LICENSE"><img src="assets/insignias/licencia.svg" height="34" alt="Licencia de Shin-MD: AGPL-3.0-only"/></a>
-<a href="https://ko-fi.com/kuroxisvg"><img src="assets/insignias/kofi.svg" height="34" alt="Ko-fi"/></a>
+<a href="https://github.com/riokuroxi-svg/Shin-MD"><img src="assets/insignias/shin-md.svg" height="34" alt="Shin-MD"/></a> <a href="https://github.com/riokuroxi-svg/Shin-MD/blob/main/LICENSE"><img src="assets/insignias/licencia.svg" height="34" alt="Licencia de Shin-MD: AGPL-3.0-only"/></a> <a href="https://ko-fi.com/kuroxisvg"><img src="assets/insignias/kofi.svg" height="34" alt="Ko-fi"/></a>
 
 </div>
 
@@ -18,12 +16,14 @@ Soy **Roxi** (`riokuroxi-svg`), desarrollador de México. Me gusta construir bot
 
 Actualmente trabajo en **Shin-MD**, un bot de WhatsApp multi-dispositivo con Node.js. También exploro Go, mensajería y herramientas multimedia. Siempre hay cosas por mejorar; los repositorios muestran el estado y las instrucciones de cada proyecto.
 
-- ⚙️ **Construyo:** bots, herramientas de instalación y proyectos con almacenamiento local.
-- 🧪 **Compruebo:** pruebas automatizadas, revisión de cambios y documentación.
-- 🌱 **Exploro:** Go, mensajería y formas de hacer los proyectos más fáciles de mantener.
-- 🇲🇽 **Desde México**, con café de olla y música de fondo.
+| 🌸 Un poco sobre mí | ✨ Lo que me interesa |
+| :--- | :--- |
+| **Desde** · México 🇲🇽 | Bots y herramientas de mensajería |
+| **Me gusta** · crear y aprender | Datos locales con SQLite |
+| **En el taller** · Shin-MD | Pruebas y documentación |
+| **De fondo** · música y café | Go y proyectos multimedia |
 
-<img src="assets/anime/banda-escritorio.jpg" width="100%" alt="Ilustración de una noche de código frente a la ventana"/>
+<img src="assets/anime/noche-animada.gif" width="100%" alt="Ilustración anime de una noche de código con pétalos y destellos animados"/>
 
 <img src="assets/divisor.svg" width="100%" alt=""/>
 
@@ -42,17 +42,12 @@ Cuenta los commits públicos atribuidos a mi cuenta en las ramas principales de 
 ## 🚀 Proyectos
 
 <p align="center">
-  <a href="https://github.com/riokuroxi-svg/Shin-MD"><img src="assets/cards/shin-md.svg" width="49%" alt="Shin-MD: bot de WhatsApp multi-dispositivo en Node.js"/></a>
-  <a href="https://github.com/riokuroxi-svg/Shin-MD-Go"><img src="assets/cards/shin-md-go.svg" width="49%" alt="Shin-MD-Go: proyecto en desarrollo con Go y whatsmeow"/></a>
-  <a href="https://github.com/riokuroxi-svg/kuroxi-platform"><img src="assets/cards/kuroxi-platform.svg" width="49%" alt="kuroxi-platform: mensajería y almacenamiento local"/></a>
-  <a href="https://github.com/riokuroxi-svg/Lab2experimental"><img src="assets/cards/lab2experimental.svg" width="49%" alt="Lab2 experimental: laboratorio de descargas"/></a>
-  <a href="https://github.com/riokuroxi-svg/Ginko-Covers"><img src="assets/cards/ginko-covers.svg" width="49%" alt="Ginko-Covers: herramientas para covers con RVC"/></a>
+  <a href="https://github.com/riokuroxi-svg/Shin-MD"><img src="assets/cards/shin-md.svg" width="390" alt="Shin-MD: bot de WhatsApp multi-dispositivo en Node.js"/></a>
+  <a href="https://github.com/riokuroxi-svg/Shin-MD-Go"><img src="assets/cards/shin-md-go.svg" width="390" alt="Shin-MD-Go: proyecto en desarrollo con Go y whatsmeow"/></a>
+  <a href="https://github.com/riokuroxi-svg/kuroxi-platform"><img src="assets/cards/kuroxi-platform.svg" width="390" alt="kuroxi-platform: mensajería y almacenamiento local"/></a>
+  <a href="https://github.com/riokuroxi-svg/Lab2experimental"><img src="assets/cards/lab2experimental.svg" width="390" alt="Lab2 experimental: laboratorio de descargas"/></a>
+  <a href="https://github.com/riokuroxi-svg/Ginko-Covers"><img src="assets/cards/ginko-covers.svg" width="390" alt="Ginko-Covers: herramientas para covers con RVC"/></a>
 </p>
-
-- **[Shin-MD](https://github.com/riokuroxi-svg/Shin-MD)** · Bot de WhatsApp con comandos, almacenamiento local y pruebas. Su README explica cómo instalarlo y usarlo en Termux y otros entornos.
-- **[Shin-MD-Go](https://github.com/riokuroxi-svg/Shin-MD-Go)** · Exploración en desarrollo de un núcleo en Go con whatsmeow.
-- **[kuroxi-platform](https://github.com/riokuroxi-svg/kuroxi-platform)** · Plataforma de mensajería y almacenamiento duradero.
-- **[Lab2experimental](https://github.com/riokuroxi-svg/Lab2experimental)** y **[Ginko-Covers](https://github.com/riokuroxi-svg/Ginko-Covers)** · Experimentos con descargas y herramientas de voz.
 
 ## ⚡ Prueba Shin-MD
 
@@ -76,7 +71,13 @@ Prepara el entorno, descarga el instalador correspondiente a la versión elegida
 
 <img src="assets/stack.svg" width="100%" alt="JavaScript, TypeScript, Node.js, Go, Python, SQLite, Bash, Docker, Linux, Git y GitHub Actions"/>
 
-Trabajo principalmente con **JavaScript y Node.js**; uso **SQLite** para datos locales, **Bash** para instalación y **GitHub Actions** para comprobar cambios. También experimento con Go y Python según el proyecto.
+| 🧩 Área | 🛠️ Herramientas |
+| :--- | :--- |
+| Bots y servicios | JavaScript · Node.js · Baileys |
+| Datos locales | SQLite |
+| Instalación y despliegue | Bash · Termux · Linux · Docker |
+| Calidad y mantenimiento | Git · GitHub Actions · pruebas |
+| Exploración | Go · Python |
 
 <img src="assets/divisor.svg" width="100%" alt=""/>
 
