@@ -78,11 +78,14 @@ Prepara el entorno, descarga el instalador correspondiente a la versión elegida
 
 | <img src="assets/flor-animada.gif" width="22" alt=""/> Área | <img src="assets/flor-animada.gif" width="22" alt=""/> Herramientas |
 | :--- | :--- |
-| Bots y servicios | JavaScript · Node.js · Baileys |
-| Datos locales | SQLite |
-| Instalación y despliegue | Bash · Termux · Linux · Docker |
-| Calidad y mantenimiento | Git · GitHub Actions · pruebas |
-| Exploración | Go · Python |
+| Bots y mensajería | JavaScript · Node.js · Baileys |
+| Servicios y conexión | Express · WebSockets · Axios |
+| Datos locales | SQLite · migraciones · caché |
+| Audio, video e imágenes | FFmpeg · yt-dlp · Sharp |
+| Entorno y despliegue | Bash · Termux · Linux · Docker |
+| Pruebas y calidad | Node.js Test Runner · ESLint · TypeScript (`tsc`) |
+| Control y automatización | Git · GitHub Actions · npm |
+| En exploración | Go · Python |
 
 <img src="assets/divisor-sakura.gif" width="100%" alt=""/>
 
