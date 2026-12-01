@@ -47,6 +47,20 @@ class ActividadTest(unittest.TestCase):
                 diferencia = ImageChops.difference(primero, siguiente).convert('L')
                 self.assertGreater(sum(n for valor, n in enumerate(diferencia.histogram()) if valor > 16), 500)
 
+    def test_ascii_incluye_escenas_y_movimiento(self):
+        ruta = Path(__file__).resolve().parents[1] / 'assets/anime/roxi-ascii-neon.gif'
+        with Image.open(ruta) as gif:
+            self.assertGreaterEqual(gif.n_frames, 40)
+            self.assertEqual(gif.info.get('loop'), 0)
+            gif.seek(0)
+            primero = gif.convert('RGB')
+            gif.seek(3)
+            parpadeo = gif.convert('RGB')
+            gif.seek(14)
+            escena_siguiente = gif.convert('RGB')
+            self.assertIsNotNone(ImageChops.difference(primero, parpadeo).getbbox())
+            self.assertIsNotNone(ImageChops.difference(primero, escena_siguiente).getbbox())
+
     def test_adornos_transparentes_y_animados(self):
         root = Path(__file__).resolve().parents[1]
         for ruta in ('assets/divisor-sakura.gif', 'assets/flor-animada.gif'):

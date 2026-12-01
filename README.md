@@ -25,6 +25,11 @@ Actualmente trabajo en **Shin-MD**, un bot de WhatsApp multi-dispositivo con Nod
 
 <img src="assets/anime/noche-animada.gif" width="100%" alt="Ilustración anime de una noche de código con pétalos y destellos animados"/>
 
+## 🌌 Mundos en movimiento
+
+<img src="assets/anime/roxi-ascii-neon.gif" width="100%" alt="Cuatro ilustraciones anime animadas con efecto ASCII y transiciones de neón"/>
+
+
 <img src="assets/divisor-sakura.gif" width="100%" alt=""/>
 
 ## ✨ Actividad
