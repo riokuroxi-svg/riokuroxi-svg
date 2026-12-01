@@ -78,14 +78,18 @@ Prepara el entorno, descarga el instalador correspondiente a la versión elegida
 
 | <img src="assets/flor-animada.gif" width="22" alt=""/> Área | <img src="assets/flor-animada.gif" width="22" alt=""/> Herramientas |
 | :--- | :--- |
-| Bots y mensajería | JavaScript · Node.js · Baileys |
-| Servicios y conexión | Express · WebSockets · Axios |
-| Datos locales | SQLite · migraciones · caché |
+| Lenguajes y entorno | JavaScript · Node.js · Go · Rust · Python |
+| Bots y mensajería | Baileys · whatsmeow · WebSockets |
+| Servicios y conexión | Express · Axios · contratos de motores |
+| Datos y entrega | SQLite · migraciones · colas · reintentos |
+| Criptografía experimental | Rust · X25519 · Ed25519 · ChaCha20-Poly1305 |
+| Pruebas de seguridad | Vectores criptográficos · pruebas adversariales y de propiedades |
 | Audio, video e imágenes | FFmpeg · yt-dlp · Sharp |
 | Entorno y despliegue | Bash · Termux · Linux · Docker |
-| Pruebas y calidad | Node.js Test Runner · ESLint · TypeScript (`tsc`) |
-| Control y automatización | Git · GitHub Actions · npm |
-| En exploración | Go · Python |
+| Calidad y automatización | Node.js Test Runner · go test · Cargo · ESLint · GitHub Actions |
+| Herramientas de desarrollo | Git · npm · TypeScript (`tsc`) |
+
+La criptografía forma parte del laboratorio de [Kuroxi Platform](https://github.com/riokuroxi-svg/kuroxi-platform), que está en desarrollo y **no cuenta con auditoría independiente**. [Shin-MD-Go](https://github.com/riokuroxi-svg/Shin-MD-Go) también sigue en desarrollo.
 
 <img src="assets/divisor-sakura.gif" width="100%" alt=""/>
 
