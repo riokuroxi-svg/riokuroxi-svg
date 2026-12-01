@@ -8,7 +8,7 @@
 
 </div>
 
-<img src="assets/divisor.svg" width="100%" alt=""/>
+<img src="assets/divisor-sakura.gif" width="100%" alt=""/>
 
 ## 🌸 Sobre mí
 
@@ -16,7 +16,7 @@ Soy **Roxi** (`riokuroxi-svg`), desarrollador de México. Me gusta construir bot
 
 Actualmente trabajo en **Shin-MD**, un bot de WhatsApp multi-dispositivo con Node.js. También exploro Go, mensajería y herramientas multimedia. Siempre hay cosas por mejorar; los repositorios muestran el estado y las instrucciones de cada proyecto.
 
-| 🌸 Un poco sobre mí | ✨ Lo que me interesa |
+| <img src="assets/flor-animada.gif" width="22" alt=""/> Un poco sobre mí | <img src="assets/flor-animada.gif" width="22" alt=""/> Lo que me interesa |
 | :--- | :--- |
 | **Desde** · México 🇲🇽 | Bots y herramientas de mensajería |
 | **Me gusta** · crear y aprender | Datos locales con SQLite |
@@ -25,7 +25,7 @@ Actualmente trabajo en **Shin-MD**, un bot de WhatsApp multi-dispositivo con Nod
 
 <img src="assets/anime/noche-animada.gif" width="100%" alt="Ilustración anime de una noche de código con pétalos y destellos animados"/>
 
-<img src="assets/divisor.svg" width="100%" alt=""/>
+<img src="assets/divisor-sakura.gif" width="100%" alt=""/>
 
 ## ✨ Actividad
 
@@ -37,16 +37,16 @@ Actualmente trabajo en **Shin-MD**, un bot de WhatsApp multi-dispositivo con Nod
 Cuenta los commits públicos atribuidos a mi cuenta en las ramas principales de mis repositorios propios, sin forks ni archivados. La semana actual es parcial. Se actualiza aproximadamente cada seis horas mediante GitHub Actions; no incluye actividad privada y puede tardar en reflejar cambios.
 </details>
 
-<img src="assets/divisor.svg" width="100%" alt=""/>
+<img src="assets/divisor-sakura.gif" width="100%" alt=""/>
 
 ## 🚀 Proyectos
 
 <p align="center">
-  <a href="https://github.com/riokuroxi-svg/Shin-MD"><img src="assets/cards/shin-md.svg" width="390" alt="Shin-MD: bot de WhatsApp multi-dispositivo en Node.js"/></a>
-  <a href="https://github.com/riokuroxi-svg/Shin-MD-Go"><img src="assets/cards/shin-md-go.svg" width="390" alt="Shin-MD-Go: proyecto en desarrollo con Go y whatsmeow"/></a>
-  <a href="https://github.com/riokuroxi-svg/kuroxi-platform"><img src="assets/cards/kuroxi-platform.svg" width="390" alt="kuroxi-platform: mensajería y almacenamiento local"/></a>
-  <a href="https://github.com/riokuroxi-svg/Lab2experimental"><img src="assets/cards/lab2experimental.svg" width="390" alt="Lab2 experimental: laboratorio de descargas"/></a>
-  <a href="https://github.com/riokuroxi-svg/Ginko-Covers"><img src="assets/cards/ginko-covers.svg" width="390" alt="Ginko-Covers: herramientas para covers con RVC"/></a>
+  <a href="https://github.com/riokuroxi-svg/Shin-MD"><img src="assets/cards/shin-md.svg" width="49%" alt="Shin-MD: bot de WhatsApp multi-dispositivo en Node.js"/></a>
+  <a href="https://github.com/riokuroxi-svg/Shin-MD-Go"><img src="assets/cards/shin-md-go.svg" width="49%" alt="Shin-MD-Go: proyecto en desarrollo con Go y whatsmeow"/></a>
+  <a href="https://github.com/riokuroxi-svg/kuroxi-platform"><img src="assets/cards/kuroxi-platform.svg" width="49%" alt="kuroxi-platform: mensajería y almacenamiento local"/></a>
+  <a href="https://github.com/riokuroxi-svg/Lab2experimental"><img src="assets/cards/lab2experimental.svg" width="49%" alt="Lab2 experimental: laboratorio de descargas"/></a>
+  <a href="https://github.com/riokuroxi-svg/Ginko-Covers"><img src="assets/cards/ginko-covers.svg" width="49%" alt="Ginko-Covers: herramientas para covers con RVC"/></a>
 </p>
 
 ## ⚡ Prueba Shin-MD
@@ -65,13 +65,13 @@ El comando instala la versión publicada **v3.9.5**. Los cambios más recientes 
 Prepara el entorno, descarga el instalador correspondiente a la versión elegida y comprueba su huella antes de ejecutarlo. Puedes revisar los scripts y sus indicaciones en el repositorio.
 </details>
 
-<img src="assets/divisor.svg" width="100%" alt=""/>
+<img src="assets/divisor-sakura.gif" width="100%" alt=""/>
 
 ## 🧰 Herramientas
 
 <img src="assets/stack.svg" width="100%" alt="JavaScript, TypeScript, Node.js, Go, Python, SQLite, Bash, Docker, Linux, Git y GitHub Actions"/>
 
-| 🧩 Área | 🛠️ Herramientas |
+| <img src="assets/flor-animada.gif" width="22" alt=""/> Área | <img src="assets/flor-animada.gif" width="22" alt=""/> Herramientas |
 | :--- | :--- |
 | Bots y servicios | JavaScript · Node.js · Baileys |
 | Datos locales | SQLite |
@@ -79,7 +79,7 @@ Prepara el entorno, descarga el instalador correspondiente a la versión elegida
 | Calidad y mantenimiento | Git · GitHub Actions · pruebas |
 | Exploración | Go · Python |
 
-<img src="assets/divisor.svg" width="100%" alt=""/>
+<img src="assets/divisor-sakura.gif" width="100%" alt=""/>
 
 <details>
 <summary>🌸 Más sobre mi forma de trabajar</summary>
@@ -89,7 +89,7 @@ Me interesa que un proyecto se pueda entender, instalar y mantener. Por eso inte
 
 </details>
 
-<img src="assets/divisor.svg" width="100%" alt=""/>
+<img src="assets/divisor-sakura.gif" width="100%" alt=""/>
 
 ## 🖼️ Un poco de inspiración
 
@@ -99,7 +99,7 @@ Me interesa que un proyecto se pueda entender, instalar y mantener. Por eso inte
   <img src="assets/anime/galeria-3.jpg" width="32%" alt="Ilustración anime con pelo blanco"/>
 </p>
 
-<img src="assets/divisor.svg" width="100%" alt=""/>
+<img src="assets/divisor-sakura.gif" width="100%" alt=""/>
 
 ## 📬 Contacto
 

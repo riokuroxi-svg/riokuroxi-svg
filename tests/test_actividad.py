@@ -47,6 +47,18 @@ class ActividadTest(unittest.TestCase):
                 diferencia = ImageChops.difference(primero, siguiente).convert('L')
                 self.assertGreater(sum(n for valor, n in enumerate(diferencia.histogram()) if valor > 16), 500)
 
+    def test_adornos_transparentes_y_animados(self):
+        root = Path(__file__).resolve().parents[1]
+        for ruta in ('assets/divisor-sakura.gif', 'assets/flor-animada.gif'):
+            with self.subTest(ruta=ruta), Image.open(root / ruta) as gif:
+                self.assertGreater(gif.n_frames, 15)
+                gif.seek(0)
+                primero = gif.convert('RGBA')
+                self.assertEqual(primero.getchannel('A').getextrema(), (0, 255))
+                gif.seek(10)
+                siguiente = gif.convert('RGBA')
+                self.assertIsNotNone(ImageChops.difference(primero, siguiente).getbbox())
+
     def test_gif_se_anima(self):
         with tempfile.TemporaryDirectory() as tmp:
             dest = Path(tmp) / 'actividad.gif'

@@ -48,3 +48,5 @@ python3 tools/verificar_perfil.py
 La acción de verificación comprueba las imágenes locales y la sintaxis de los SVG. La acción de actividad consulta la API de GitHub aproximadamente cada seis horas, ejecuta las pruebas y actualiza únicamente `assets/actividad.gif` por la API cuando cambia. GitHub crea el commit de la automatización; no utiliza una clave personal. La gráfica cuenta commits públicos atribuidos a la cuenta en las ramas principales de repos propios no archivados y no incluye contribuciones privadas. GitHub puede demorar la ejecución programada o la actualización de su caché.
 
 La portada animada se genera con `python3 tools/portada_animada.py` (requiere Pillow y CairoSVG); la gráfica con `python3 tools/actividad.py` (requiere Pillow y, para más cuota de API, `GH_TOKEN`). Para comprobar el generador: `python3 -m unittest discover -s tests -v`.
+
+Los divisores y flores animadas se regeneran con `python3 tools/adornos_animados.py`. Son GIF transparentes para verse tanto en el tema oscuro como en el claro.
