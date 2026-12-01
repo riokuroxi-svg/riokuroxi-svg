@@ -1,0 +1,49 @@
+import importlib.util
+from datetime import datetime, timezone
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+from PIL import Image
+
+spec = importlib.util.spec_from_file_location('actividad', Path(__file__).resolve().parents[1] / 'tools/actividad.py')
+actividad = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(actividad)
+
+class ActividadTest(unittest.TestCase):
+    def test_filtra_autor_forks_y_fecha(self):
+        fecha = datetime(2026, 12, 1, 12, tzinfo=timezone.utc)
+        repos = [{'name': 'uno', 'fork': False, 'archived': False}, {'name': 'fork', 'fork': True}]
+        def datos(url):
+            if '/users/' in url:
+                return iter(repos)
+            return iter([
+                {'author': {'login': 'riokuroxi-svg'}, 'commit': {'author': {'date': '2026-12-01T01:00:00Z'}}},
+                {'author': {'login': 'alguien'}, 'commit': {'author': {'date': '2026-12-01T01:00:00Z'}}},
+                {'author': None, 'commit': {'author': {'date': '2026-12-01T01:00:00Z'}}},
+                {'author': {'login': 'riokuroxi-svg'}, 'commit': {'author': {'date': '2026-08-01T01:00:00Z'}}},
+            ])
+        with patch.object(actividad, 'paginar', side_effect=datos):
+            resultado = actividad.consultar(fecha)
+        self.assertEqual(resultado['semanas'], [0] * 11 + [1])
+        self.assertEqual(resultado['repositorios'], 1)
+
+    def test_paginacion_no_trunca_y_propagacion_de_errores(self):
+        with patch.object(actividad, 'pedir', side_effect=[[1] * 100, [2]]):
+            self.assertEqual(len(list(actividad.paginar('https://example.test'))), 101)
+        with patch.object(actividad, 'pedir', side_effect=RuntimeError('fallo')):
+            with self.assertRaises(RuntimeError):
+                list(actividad.paginar('https://example.test'))
+
+    def test_gif_se_anima(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dest = Path(tmp) / 'actividad.gif'
+            actividad.dibujar({'semanas': list(range(12)), 'repositorios': 3, 'fecha': '2026-12-01'}, dest)
+            with Image.open(dest) as gif:
+                self.assertGreater(gif.n_frames, 1)
+                self.assertEqual(gif.size, (1100, 270))
+        with self.assertRaises(ValueError):
+            actividad.dibujar({'semanas': [1], 'repositorios': 3, 'fecha': '2026-12-01'})
+
+if __name__ == '__main__':
+    unittest.main()
