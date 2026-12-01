@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portada-animada.gif" width="100%" alt="Roxi · desarrollo de bots, memoria local y software abierto; pétalos animados"/>
+<img src="assets/portada-sakura.gif" width="100%" alt="Roxi · desarrollo de bots, memoria local y software abierto; pétalos animados"/>
 
 [Sobre mí](#-sobre-mí) · [Actividad](#-actividad) · [Proyectos](#-proyectos) · [Instalación](#-prueba-shin-md) · [Herramientas](#-herramientas) · [Contacto](#-contacto)
 

@@ -37,7 +37,7 @@ class ActividadTest(unittest.TestCase):
 
     def test_ilustraciones_se_mueven(self):
         root = Path(__file__).resolve().parents[1]
-        for ruta in ('assets/portada-animada.gif', 'assets/anime/noche-animada.gif'):
+        for ruta in ('assets/portada-sakura.gif', 'assets/anime/noche-animada.gif'):
             with self.subTest(ruta=ruta), Image.open(root / ruta) as gif:
                 self.assertGreater(gif.n_frames, 15)
                 gif.seek(0)

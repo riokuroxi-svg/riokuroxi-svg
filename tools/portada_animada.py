@@ -53,7 +53,7 @@ def animar(base, destino, semilla, cuantos, velocidad, brillo=False):
 def main():
     png = cairosvg.svg2png(url=str(ROOT / 'assets/portada.svg'), output_width=900)
     hero = Image.open(io.BytesIO(png)).convert('RGBA')
-    animar(hero, ROOT / 'assets/portada-animada.gif', 19, 28, 100, brillo=True)
+    animar(hero, ROOT / 'assets/portada-sakura.gif', 19, 28, 100, brillo=True)
     escena = Image.open(ROOT / 'assets/anime/banda-escritorio.jpg').convert('RGBA')
     escena.thumbnail((850, 400), Image.Resampling.LANCZOS)
     animar(escena, ROOT / 'assets/anime/noche-animada.gif', 27, 30, 100, brillo=True)
