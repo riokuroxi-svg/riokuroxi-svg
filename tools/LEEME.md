@@ -38,3 +38,11 @@ en PNG viven en `assets/src/` para poder rehacerlas sin perder calidad.
 La portada lleva su ilustración **dentro** del SVG, como data URI: cuando GitHub
 sirve un SVG por su caché de imágenes, una ruta relativa deja de resolver y la
 ilustración desaparecería. Por eso `assets/portada.svg` se basta solo.
+
+## Comprobación del perfil
+
+```bash
+python3 tools/verificar_perfil.py
+```
+
+La acción de GitHub comprueba las imágenes locales del README y la sintaxis de los SVG. No publica commits automáticamente. Las gráficas antiguas no aparecen en el perfil; los cambios del arte se regeneran y revisan antes de publicarlos.

@@ -1,88 +1,28 @@
-# ═══════════════════════════════════════════════════════════════════
-#  perfil.yml — el perfil se redibuja solo cuando cambia su código.
-#
-#  Las piezas de assets/ son SVG generados, no archivos dibujados a mano.
-#  Si alguien edita tools/ y sube el cambio sin regenerarlas, el README se
-#  queda enseñando la versión vieja y nadie se entera. Esto lo comprueba en
-#  cada push: regenera, compara y, si hay diferencias, las commitea.
-#
-#  No usa servicios de terceros para las estadísticas (nada de
-#  github-readme-stats): el arte y los números de las tarjetas viven en
-#  tools/build_assets.py; los de la franja de actividad salen de
-#  tools/estadisticas.json, que refresca el workflow actividad.yml.
-# ═══════════════════════════════════════════════════════════════════
-name: perfil
+name: Verificar perfil
 
 on:
   push:
     branches: [main]
     paths:
-      - "tools/**"
-      - "assets/src/**"
-      - "README.md"
-      - ".github/workflows/perfil.yml"
+      - 'README.md'
+      - 'assets/**'
+      - 'tools/**'
+      - '.github/workflows/perfil.yml'
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'assets/**'
+      - 'tools/**'
+      - '.github/workflows/perfil.yml'
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  redibujar:
+  verificar:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: Dependencias (Pillow, fontTools y el kanji 反魂)
-        run: |
-          python -m pip install --upgrade pip
-          # numpy: preparar_arte.py lo necesita para las imágenes. Faltaba
-          # aquí desde el 10 de noviembre y el workflow llevaba fallando en
-          # silencio en cada push.
-          pip install pillow fonttools numpy
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends fonts-noto-cjk
-
-      - name: Redibujar las piezas
-        run: |
-          python tools/preparar_arte.py
-          python tools/build_assets.py
-
-      - name: Comprobar que no queda ninguna referencia externa
-        run: |
-          # Si alguien vuelve a pegar una imagen servida por un tercero, esto
-          # lo caza. Se miran solo las imágenes (src=), no los enlaces: los
-          # <a href> a GitHub o a Ko-fi son clics, no recursos que cargar.
-          if grep -En '<img[^>]+src="https?://|!\[[^]]*\]\(https?://' README.md; then
-            echo "::error::El README volvió a cargar una imagen de un servicio externo."
-            exit 1
-          fi
-          # Y que ningún SVG enlace a algo que no esté en el repositorio.
-          if grep -REn "href=\"https?://" assets --include="*.svg" | grep -v "<a "; then
-            echo "::error::Algún SVG enlaza recursos de fuera; se verá roto en GitHub."
-            exit 1
-          fi
-
-      - name: Commit si cambió algo
-        run: |
-          if [ -n "$(git status --porcelain)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A
-            git commit -m "chore(perfil): redibujar las piezas de assets/"
-            # Mismo motivo que en actividad.yml: los dos workflows escriben en
-            # assets/, así que un push simultáneo puede ser rechazado.
-            for intento in 1 2 3; do
-              if git push; then
-                break
-              fi
-              echo "Push rechazado (intento $intento): rebobinando sobre origin/main…"
-              git pull --rebase --autostash --quiet origin main
-              sleep $((intento * 5))
-            done
-          else
-            echo "Todo al día: las piezas ya coinciden con tools/."
-          fi
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Comprobar imágenes y SVG
+        run: python3 tools/verificar_perfil.py

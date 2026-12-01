@@ -105,13 +105,13 @@ def portada():
     lienzo.texto(c, BALOO, "Roxi", 52, 64, 276, P["sakura_fuerte"])
 
     c.linea(66, 300, 250, 300, P["sakura"], 2.5)
-    lienzo.texto(c, NUNITO, "Arquitecto de software · bots autónomos,", 18, 64, 330, P["tinta_suave"])
-    lienzo.texto(c, NUNITO, "memoria local y anti-ban nativo.", 18, 64, 353, P["tinta_suave"])
+    lienzo.texto(c, NUNITO, "Desarrollo de bots y herramientas,", 18, 64, 330, P["tinta_suave"])
+    lienzo.texto(c, NUNITO, "memoria local y software abierto.", 18, 64, 353, P["tinta_suave"])
 
     x = 64
     for txt, fondo, color in [
         ("Shin-MD", P["sakura_fuerte"], P["papel"]),
-        (f"{PRUEBAS} pruebas", P["papel"], P["lila_fuerte"]),
+        ("Node.js · SQLite", P["papel"], P["lila_fuerte"]),
         ("AGPL-3.0-only", P["menta"], "#1E3B33"),
     ]:
         x += lienzo.pastilla(c, QUICK, txt, x, 388, tam=13, fondo=fondo, color=color) + 9
@@ -161,8 +161,8 @@ def pie():
 # Antes estaban escritas a mano en cinco lugares del script y en seis del
 # README, así que el perfil anunciaba «v3.7.0 · 370 pruebas» cuando la
 # suite ya iba por 410. Se cambian aquí y se regenera todo.
-VERSION = "v3.7.9"
-PRUEBAS = "614"      # test/resumen-suite.json de Shin-MD (18-11-2026)
+VERSION = "v3.9.5"
+PRUEBAS = "688"      # suite en main, 30-11-2026; puede cambiar
 COMANDOS = "216"     # scripts/auditar-comandos.mjs de Shin-MD
 
 # ═════════════════════════════════════════════════════════════ tarjetas ══
@@ -172,9 +172,9 @@ PROYECTOS = [
         archivo="shin-md",
         titulo="Shin-MD",
         lema="反魂",
-        texto="Bot de WhatsApp multi-device con núcleo propio: anti-ban nativo, "
-              f"memoria SQLite y {COMANDOS} comandos. Se instala con una línea.",
-        etiquetas=[(VERSION, "sakura"), (f"{PRUEBAS} pruebas", "menta"), ("AGPL-3.0", "lila")],
+        texto="Bot de WhatsApp multi-device con núcleo propio, "
+              "memoria SQLite y herramientas para instalarlo y administrarlo.",
+        etiquetas=[("Node.js", "sakura"), ("WhatsApp", "menta"), ("AGPL-3.0", "lila")],
         color=P["sakura_fuerte"],
         miniatura="thumb-portada.jpg",
     ),
@@ -192,7 +192,7 @@ PROYECTOS = [
         archivo="kuroxi-platform",
         titulo="kuroxi-platform",
         lema="plataforma",
-        texto="Mensajería offline, entrega garantizada y almacenamiento duradero "
+        texto="Mensajería offline y almacenamiento duradero "
               "para cuando la red no está.",
         etiquetas=[("JavaScript", "ambar"), ("durable", "menta")],
         color="#3E7CB1",
@@ -213,7 +213,7 @@ PROYECTOS = [
         titulo="Ginko-Covers",
         lema="voz de anime",
         texto="Covers de canciones con voz de anime (RVC) desplegados en GPU "
-              "gratuita, para que el bot los cante.",
+              "para integrar con el bot.",
         etiquetas=[("Python", "menta"), ("RVC", "sakura")],
         color="#57B79B",
         miniatura="thumb-prado.jpg",
@@ -583,7 +583,7 @@ def insignia(archivo, texto, fondo, tinta, icono=None, ancho=None):
 def insignias():
     """Las cuatro pastillas que antes venían de shields.io."""
     return [
-        insignia("shin-md", f"Shin-MD · {VERSION}", P["sakura_fuerte"], P["papel"], icono="flor"),
+        insignia("shin-md", "Shin-MD", P["sakura_fuerte"], P["papel"], icono="flor"),
         insignia("licencia", "AGPL-3.0-only", P["lila_fuerte"], P["papel"], icono="estrella"),
         insignia("kofi", "Invítame un café", P["ambar"], "#4A3410", icono="flor"),
         insignia("repos", "Repositorios", P["tinta"], P["papel"], icono="estrella"),
