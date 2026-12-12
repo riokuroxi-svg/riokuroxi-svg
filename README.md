@@ -59,10 +59,10 @@ Cuenta los commits públicos atribuidos a mi cuenta en las ramas principales de 
 Instalación en una línea para Termux y otros entornos compatibles:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/riokuroxi-svg/Shin-MD/v3.9.5/shin.sh | sh
+curl -fsSL https://raw.githubusercontent.com/riokuroxi-svg/Shin-MD/v4.0.0/shin.sh | sh
 ```
 
-El comando instala la versión publicada **v3.9.5**. Los cambios más recientes de `main`, incluidos los posteriores a esa etiqueta, aún no están en esa versión. Consulta los requisitos y opciones en el [README de Shin-MD](https://github.com/riokuroxi-svg/Shin-MD#readme).
+El comando instala la versión publicada **v4.0.0** (la más reciente). Los cambios más recientes de `main`, incluidos los posteriores a esa etiqueta, aún no están en esa versión. Consulta los requisitos y opciones en el [README de Shin-MD](https://github.com/riokuroxi-svg/Shin-MD#readme).
 
 <details>
 <summary>¿Qué hace el instalador?</summary>
