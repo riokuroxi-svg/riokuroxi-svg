@@ -14,13 +14,13 @@
 
 Soy **Roxi** (`riokuroxi-svg`), desarrollador de México. Me gusta construir bots de mensajería y herramientas que puedan funcionar con datos locales. En mis proyectos intento combinar una presentación cuidada con documentación y pruebas que ayuden a mantener el código.
 
-Actualmente trabajo en **Shin-MD**, un bot de WhatsApp multi-dispositivo con Node.js. También exploro Go, mensajería y herramientas multimedia. Siempre hay cosas por mejorar; los repositorios muestran el estado y las instrucciones de cada proyecto.
+Desarrollé durante años **Shin-MD**, un bot de WhatsApp multi-dispositivo con Node.js. La línea de Node/Baileys cierra en **v5.0.0** y queda en mantenimiento; el desarrollo continúa en [**Shin-MD-Go**](https://github.com/riokuroxi-svg/Shin-MD-Go), con Go y whatsmeow. También exploro mensajería y herramientas multimedia. Siempre hay cosas por mejorar; los repositorios muestran el estado y las instrucciones de cada proyecto.
 
 | <img src="assets/flor-animada.gif" width="22" alt=""/> Un poco sobre mí | <img src="assets/flor-animada.gif" width="22" alt=""/> Lo que me interesa |
 | :--- | :--- |
 | **Desde** · México 🇲🇽 | Bots y herramientas de mensajería |
 | **Me gusta** · crear y aprender | Datos locales con SQLite |
-| **En el taller** · Shin-MD | Pruebas y documentación |
+| **En el taller** · Shin-MD-Go | Pruebas y documentación |
 | **De fondo** · música y café | Go y proyectos multimedia |
 
 <img src="assets/anime/noche-animada.gif" width="100%" alt="Ilustración anime de una noche de código con pétalos y destellos animados"/>
@@ -59,10 +59,10 @@ Cuenta los commits públicos atribuidos a mi cuenta en las ramas principales de 
 Instalación en una línea para Termux y otros entornos compatibles:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/riokuroxi-svg/Shin-MD/v4.0.0/shin.sh | sh
+curl -fsSL https://raw.githubusercontent.com/riokuroxi-svg/Shin-MD/v5.0.0/shin.sh | sh
 ```
 
-El comando instala la versión publicada **v4.0.0** (la más reciente). Los cambios más recientes de `main`, incluidos los posteriores a esa etiqueta, aún no están en esa versión. Consulta los requisitos y opciones en el [README de Shin-MD](https://github.com/riokuroxi-svg/Shin-MD#readme).
+El comando instala **v5.0.0**, la última versión de la línea Node/Baileys. Shin-MD queda en mantenimiento (solo correcciones) y el desarrollo avanza en [**Shin-MD-Go**](https://github.com/riokuroxi-svg/Shin-MD-Go). Consulta los requisitos y opciones en el [README de Shin-MD](https://github.com/riokuroxi-svg/Shin-MD#readme).
 
 <details>
 <summary>¿Qué hace el instalador?</summary>
