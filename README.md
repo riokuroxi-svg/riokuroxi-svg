@@ -59,7 +59,7 @@ Cuenta los commits públicos atribuidos a mi cuenta en las ramas principales de 
 Instalación en una línea para Termux y otros entornos compatibles:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/riokuroxi-svg/Shin-MD/v5.0.0/shin.sh | sh
+curl -fsSL https://raw.githubusercontent.com/riokuroxi-svg/Shin-MD/main/shin.sh | sh
 ```
 
 El comando instala **v5.0.0**, la última versión de la línea Node/Baileys. Shin-MD queda en mantenimiento (solo correcciones) y el desarrollo avanza en [**Shin-MD-Go**](https://github.com/riokuroxi-svg/Shin-MD-Go). Consulta los requisitos y opciones en el [README de Shin-MD](https://github.com/riokuroxi-svg/Shin-MD#readme).
